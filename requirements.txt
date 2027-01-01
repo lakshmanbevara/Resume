@@ -1,0 +1,13 @@
+# Vercel Python Serverless Function Dependencies (slim — no dev/test/uvicorn extras)
+fastapi>=0.115.0
+pymongo>=4.10.0
+pydantic>=2.9.0
+pydantic[email]>=2.9.0
+pydantic-settings>=2.6.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.17
+PyJWT>=2.10.0
+bcrypt>=4.2.0
+pypdf>=5.1.0
+python-docx>=1.1.2
+reportlab>=4.2.5
