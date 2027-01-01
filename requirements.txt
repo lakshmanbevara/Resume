@@ -1,6 +1,6 @@
-# Vercel Python Serverless Function Dependencies (slim — no dev/test/uvicorn extras)
+# Vercel Python Serverless Function Dependencies (slim)
 fastapi>=0.115.0
-pymongo>=4.10.0
+pymongo[srv]>=4.10.0
 pydantic>=2.9.0
 pydantic[email]>=2.9.0
 pydantic-settings>=2.6.0
